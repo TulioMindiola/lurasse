@@ -117,7 +117,7 @@ p { text-wrap: pretty; }
 .hero h1 span { display: block; }
 .hero__lead { margin-top: 36px; max-width: 30ch; font-size: max(18px, var(--s-b)); font-weight: 500; position: relative; z-index: 3; }
 .hero__actions { margin-top: 28px; display: flex; align-items: center; gap: 22px; position: relative; z-index: 3; }
-.hero__facts { margin-top: 22px; font-size: var(--s-s); font-weight: 600; max-width: 34ch; position: relative; z-index: 3; }
+.hero__facts { margin-top: 22px; font-size: var(--s-s); font-weight: 600; max-width: calc(34ch + 84px); padding-right: 84px; position: relative; z-index: 3; } /* deja libre la esquina del botón de WhatsApp */
 .hero__iso { width: clamp(64px, 6vw, 96px); color: var(--wine); margin-bottom: 18px; }
 
 /* ---------- marquee de frases ---------- */
@@ -387,7 +387,6 @@ p { text-wrap: pretty; }
   .hero__text { padding: 70px var(--margin) 36px; }
   .hero h1 { font-size: min(13.5vw, 21svh); }
   .hero__iso { display: none; }
-  .hero__facts { padding-right: 78px; }
   .hero__lead { margin-top: 22px; }
   .hero__actions { margin-top: 18px; }
   .hero__facts { margin-top: 14px; }
