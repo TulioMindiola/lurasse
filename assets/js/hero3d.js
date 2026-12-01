@@ -170,7 +170,7 @@ async function init() {
     spinner.add(body);
     if (d.head) {
       const shape = new THREE.Shape(d.head.map(([x, y]) => new THREE.Vector2(x, y)));
-      const hg = new THREE.ExtrudeGeometry(shape, { depth: d.headDepth, bevelEnabled: true, bevelThickness: 0.008, bevelSize: 0.006, bevelSegments: 3, curveSegments: 1 });
+      const hg = new THREE.ExtrudeGeometry(shape, { depth: d.headDepth, bevelEnabled: true, bevelThickness: 0.02, bevelSize: 0.01, bevelSegments: 5, curveSegments: 1 });
       hg.translate(0, 0, -d.headDepth / 2);
       const hm = new THREE.MeshPhysicalMaterial({ color: 0x151214, roughness: 0.34, clearcoat: 0.9, clearcoatRoughness: 0.2, clippingPlanes: [ground] });
       spinner.add(new THREE.Mesh(hg, hm));
